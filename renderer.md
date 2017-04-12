@@ -1,8 +1,5 @@
 # This is the main page containing all information regarding the new renderer
 
-## Table of contents
-[toc]
-
 ## API's
 
 - ideally support opengl and vulkan rendering. The architecture should allow an easy integration of vulkan, OpenGL is first target.
