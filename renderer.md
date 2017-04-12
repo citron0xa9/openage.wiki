@@ -1,4 +1,4 @@
-#This is the main page containing all information regarding the new renderer
+#This is the main page containing all information regarding the new renderer#
 
 ##Table of contents
 [toc]
