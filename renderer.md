@@ -16,6 +16,7 @@
 ## Requirements
 
 - **Rendering textured quads (tile rendering)**
+    - for textures keep the pack and unpack alignment of opengl in mind (see [this](https://www.khronos.org/registry/OpenGL-Refpages/es2.0/xhtml/glPixelStorei.xml)
 - **multipass rendering**
     - **render to texture**
 - **terrain rendering**
@@ -23,6 +24,7 @@
 - support of much textures, texture atlases ( Vulkan has ImageViews see [this](https://www.khronos.org/registry/vulkan/specs/1.0/man/html/vkCreateImageView.html), but maybe prefer OpenGL and Vulkan shared solution)
 - abstract view on passes with pass inputs (textures, uniforms, not attributes?!) and pass outputs (render targets, textures)
     - for uniforms using uniform buffer objects is preferred by myself (performance, more compatible to vulkan, in the end it is whats the driver does)
+        - regarding buffers used in shaders a memory layout has to be respected. The std140 layout should be used because its compatible with vulkan, see [this](https://www.khronos.org/registry/OpenGL/extensions/ARB/ARB_uniform_buffer_object.txt) "Sub-section 2.15.3.1.2 - Standard Uniform Block Layout"
 - use drawables for drawing quads or complex geometries
     - because vulkan has no glsl reflection like glGetAttribLocation it is preferred to implement some logic that maps attributes of drawables to the correct position for the shader (more information can be found [here](https://github.com/citron0xa9/openage/wiki/vamap)
 - **outline drawing**
