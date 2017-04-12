@@ -26,13 +26,13 @@
 - use drawables for drawing quads or complex geometries
     - because vulkan has no glsl reflection like glGetAttribLocation it is preferred to implement some logic that maps attributes of drawables to the correct position for the shader (more information can be found [here](https://github.com/citron0xa9/openage/wiki/vamap)
 - **outline drawing**
-- 3D coordinate system with classic *modelViewProject-Matrix* to handle drawing objects at specific positions.
+- **3D coordinate system with classic *modelViewProject-Matrix* to handle drawing objects at specific positions.**
     - orthographic projection should be the first projection method to use
     - maybe conversion from/to other openage coordinate systems is required
 - [Phong illumination](https://en.wikipedia.org/wiki/Phong_reflection_model) could be needed
 - use of heightmaps, tesselation of terrain for terrain with... different heights ;)
 - texture compression (low priority currently)
-- use depth testing for correct order of drawing
+- **use depth testing for correct order of drawing**
 - low priority: minimize overdraw using a scenegraph
 - basic view-frustum culling to enhance performance
 - terrain blending
