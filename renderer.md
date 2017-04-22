@@ -30,7 +30,7 @@ and [this](https://github.com/SFTtech/openage/pull/287)
     - for uniforms using uniform buffer objects is preferred by myself (performance, more compatible to vulkan, in the end it is whats the driver does)
         - regarding buffers used in shaders a memory layout has to be respected. The std140 layout should be used because its compatible with vulkan, see [this](https://www.khronos.org/registry/OpenGL/extensions/ARB/ARB_uniform_buffer_object.txt) "Sub-section 2.15.3.1.2 - Standard Uniform Block Layout"
     - DONE: using old style OpenGL uniform variables -> should be ok
-- DONE: use geometry class/struct for drawing quads or complex geometries
+- STARTED: use geometry class/struct for drawing quads or complex geometries
     - because vulkan has no glsl reflection like `glGetAttribLocation` it is preferred to implement some logic that maps attributes of drawables to the correct position for the shader (more information can be found [here](https://github.com/citron0xa9/openage/wiki/vamap)
 - **outline drawing**
 - **3D coordinate system with classic *modelViewProject-Matrix* to handle drawing objects at specific positions.**
@@ -54,6 +54,8 @@ and [this](https://github.com/SFTtech/openage/pull/287)
 ## Roadmap
 
 - 3D coordinate system
+- implement, use geometry class
+    - how to pass vertex attributes belongs here
 - game renderer that is "link" between renderer and game
 - terrain drawing -> blending, tesselation, ...
 - scene drawing, scene graph?
