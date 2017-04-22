@@ -46,7 +46,8 @@ and [this](https://github.com/SFTtech/openage/pull/287)
     - -> basic view-frustum culling to enhance performance
 - terrain blending
 - occlusion queries (to further enhance performance?!)
-- DONE: pixel perfect hitbox (render object id into texture)
+- ALMOST DONE: pixel perfect hitbox (render object id into texture)
+    - TODO: support 32 bit id's
 - maybe remove some dependencies on SDL (e.g. for storing a texture)
 - a way to parallel rendering tasks, only vulkan can use this but its a key benefit. Using an abstract implementation where OpenGL can simply do the work in one thread would be optimal
 
